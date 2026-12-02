@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" role="img" aria-labelledby="title desc">
+<title id="title">HoldTalk voice typing workflow</title><desc id="desc">Hold the middle mouse button, speak, release, and text appears at the active cursor. This is a schematic illustration, not an application screenshot.</desc>
+<rect width="1000" height="410" rx="24" fill="#0f172a"/>
+<rect x="30" y="28" width="940" height="354" rx="20" fill="#172438" stroke="#30435b"/>
+<text x="54" y="63" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#67e8f9">HOLDTALK / WINDOWS DICTATION</text>
+<text x="54" y="108" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#f8fafc">Hold. Speak. Release.</text>
+<text x="54" y="137" font-family="Arial,sans-serif" font-size="15" fill="#a9bad0">Speech to text at your cursor, with local CPU recognition by default.</text>
+<g font-family="Arial,sans-serif">
+<rect x="54" y="164" width="268" height="147" rx="14" fill="#21324a" stroke="#3b526b"/>
+<text x="72" y="190" font-size="12" letter-spacing="1.2" font-weight="700" fill="#7dd3fc">01 / HOLD</text>
+<rect x="83" y="209" width="49" height="71" rx="23" fill="none" stroke="#bad5e9" stroke-width="2.5"/><path d="M107 210v20" stroke="#bad5e9" stroke-width="2"/><rect x="103" y="218" width="9" height="23" rx="4.5" fill="#67e8f9"/><circle cx="107.5" cy="229.5" r="17" fill="none" stroke="#67e8f9" stroke-width="1.5"/>
+<text x="147" y="236" font-size="17" font-weight="700" fill="#f8fafc">Middle button</text><text x="147" y="259" font-size="13" fill="#a9bad0">Hold to record</text>
+<path d="M333 237h24m-8-7 8 7-8 7" stroke="#67e8f9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="367" y="164" width="268" height="147" rx="14" fill="#21324a" stroke="#3b526b"/>
+<text x="385" y="190" font-size="12" letter-spacing="1.2" font-weight="700" fill="#7dd3fc">02 / SPEAK</text>
+<path d="M392 243v-15m9 23v-31m9 36v-41m9 48v-55m9 42v-29m9 35v-41m9 28v-15" stroke="#67e8f9" stroke-width="3.2" stroke-linecap="round"/>
+<text x="469" y="236" font-size="17" font-weight="700" fill="#f8fafc">Local ASR</text><text x="469" y="259" font-size="13" fill="#a9bad0">Hotwords + cleanup</text>
+<path d="M646 237h24m-8-7 8 7-8 7" stroke="#67e8f9" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="680" y="164" width="266" height="147" rx="14" fill="#21324a" stroke="#3b526b"/>
+<text x="698" y="190" font-size="12" letter-spacing="1.2" font-weight="700" fill="#7dd3fc">03 / RELEASE</text>
+<rect x="700" y="211" width="226" height="65" rx="7" fill="#0f172a" stroke="#52677e"/>
+<text x="710" y="236" font-size="15" fill="#f8fafc">Send the project update.</text><path d="M710 251h85" stroke="#617a96" stroke-width="2" stroke-linecap="round"/><path d="M797 244v15" stroke="#67e8f9" stroke-width="2.5"/>
+<text x="700" y="295" fill="#a9bad0" font-size="12">Text at your active cursor</text>
+<text x="54" y="348" fill="#b4c6dc" font-size="14">SenseVoiceSmall by FunAudioLLM · Custom vocabulary · Optional cloud polishing (off by default)</text>
+<text x="946" y="348" text-anchor="end" fill="#8096b1" font-size="11">SCHEMATIC</text>
+</g></svg>
